@@ -23,7 +23,7 @@ Glossary:
 * **Hexadecimal** - Base 16 language
 * **Registers** - high speed storage space inside a processor
 * **Memory Partitioning** - divides memory into various sections
-* * Paging - physical memory divided into equal size page frames and the program is divided into equal sized pages
+* **Paging** - physical memory divided into equal size page frames and the program is divided into equal sized pages
 * **Hard drive** - a high-capacity, self-contained storage device containing a read-write mechanism plus one or more hard disks, inside a sealed physical unit
 * **SSD (Solid-State Drive)** - a storage device containing non volatile flash memory, used in place of a hard disk because of its much greater speed
 * **Allocation** - distributing data for certain duties or outcomes
