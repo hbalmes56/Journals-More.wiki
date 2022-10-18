@@ -19,14 +19,17 @@ https://docs.google.com/document/d/14fc64ao3h_CNV0gpUlg9AQk4qhcM5I6AqFpcJWg4fro/
 
 
 Glossary:
-Binary - Base 2 language
-Hexadecimal - Base 16 language
-Registers - high speed storage space inside a processor
-Memory Partitioning - divides memory into various sections
-Paging - physical memory divided into equal size page frames and the program is divided into equal sized pages
-Hard drive - a high-capacity, self-contained storage device containing a read-write mechanism plus one or more hard disks, inside a sealed physical unit
-SSD (Solid-State Drive) - a storage device containing non volatile flash memory, used in place of a hard disk because of its much greater speed
-Allocation - distributing data for certain duties or outcomes
+* **Binary** - Base 2 language
+* **Hexadecimal** - Base 16 language
+* **Registers** - high speed storage space inside a processor
+* **Memory Partitioning** - divides memory into various sections
+* * Paging - physical memory divided into equal size page frames and the program is divided into equal sized pages
+* **Hard drive** - a high-capacity, self-contained storage device containing a read-write mechanism plus one or more hard disks, inside a sealed physical unit
+* **SSD (Solid-State Drive)** - a storage device containing non volatile flash memory, used in place of a hard disk because of its much greater speed
+* **Allocation** - distributing data for certain duties or outcomes
+* **Restore point** - snapshots taken of the system to back up certain files
+* **System Configuration Utility** - used to troubleshoot Windows startup problems (disables startup programs and services)
+* **Task Manager** - Windows-based utility that displays applications currently loaded into memory, processes that are currently running, processor usage, and memory details.
 
 Any Questions (and answers) During class:
 
