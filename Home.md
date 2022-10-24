@@ -17,6 +17,10 @@ https://docs.google.com/document/d/12aP5J_XTlkyFHbe-U6YD5Vo0_qBgv7h4jqHeu9ColoI/
 
 https://docs.google.com/document/d/14fc64ao3h_CNV0gpUlg9AQk4qhcM5I6AqFpcJWg4fro/edit - Journal 6
 
+There was no Week 7 Journal for class.
+
+https://docs.google.com/document/d/15oFb1WUP90YuBhbzEt7C0CuSWPnfk7aEJ2KwxiZRFA4/edit?usp=sharing - Journal 8
+
 
 Glossary:
 * **Binary** - Base 2 language
