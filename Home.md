@@ -21,6 +21,12 @@ There was no Week 7 Journal for class.
 
 https://docs.google.com/document/d/15oFb1WUP90YuBhbzEt7C0CuSWPnfk7aEJ2KwxiZRFA4/edit?usp=sharing - Journal 8
 
+https://docs.google.com/document/d/1PvImMVUZBSkkgPMpXksTowXrrqAjg2IfJ1Je9fGKdWY/edit 
+- Journal 9
+
+https://docs.google.com/document/d/1-pdoJExWxc528yHzT0OB4izmD2GAMqiIMTKoOCKcND8/edit 
+- Journal 12
+
 
 Glossary:
 * **Binary** - Base 2 language
@@ -34,6 +40,9 @@ Glossary:
 * **Restore point** - snapshots taken of the system to back up certain files
 * **System Configuration Utility** - used to troubleshoot Windows startup problems (disables startup programs and services)
 * **Task Manager** - Windows-based utility that displays applications currently loaded into memory, processes that are currently running, processor usage, and memory details.
+* **Security Policy** - usually communicated within a workplace to determine different security measures
+* **OSI Model** - 7 steps to describe how a computer communicates with others over a network
+
 
 Any Questions (and answers) During class:
 
